@@ -1,0 +1,258 @@
+{
+  "SW Tilter": {
+    "uid": "TL01",
+    "kind": "effect",
+    "harvested_from": "Arena 7.29.0",
+    "params": [
+      {
+        "name": "Opacity",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0,
+        "drywet": true
+      },
+      {
+        "name": "Focus Shape",
+        "type": "choice",
+        "options": [
+          "Linear Band",
+          "Radial",
+          "Tilted Plane",
+          "Image Depth (guess)"
+        ],
+        "default": "Linear Band",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Focus X",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Focus Y",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.550000011920929
+      },
+      {
+        "name": "Angle",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Focus Width",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.25
+      },
+      {
+        "name": "Feather",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.4000000059604645
+      },
+      {
+        "name": "Iris Aspect",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Horizon",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.3499999940395355
+      },
+      {
+        "name": "Tilt",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Falloff Rate",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Depth Focus",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.699999988079071
+      },
+      {
+        "name": "Depth Contrast",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.44999998807907104
+      },
+      {
+        "name": "Invert Focus",
+        "type": "bool",
+        "default": false
+      },
+      {
+        "name": "Blur",
+        "type": "choice",
+        "options": [
+          "Gaussian",
+          "Bokeh Disc"
+        ],
+        "default": "Gaussian",
+        "values": [
+          0.0,
+          1.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Blur Amount",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.4000000059604645
+      },
+      {
+        "name": "Quality",
+        "type": "choice",
+        "options": [
+          "Draft",
+          "Good",
+          "Best"
+        ],
+        "default": "Good",
+        "values": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "default_value": 1.0
+      },
+      {
+        "name": "Aperture",
+        "type": "choice",
+        "options": [
+          "Circular",
+          "5 Blades",
+          "6 Blades",
+          "7 Blades",
+          "8 Blades",
+          "9 Blades"
+        ],
+        "default": "Circular",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Aperture Angle",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+      },
+      {
+        "name": "Highlights",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.3499999940395355
+      },
+      {
+        "name": "Saturation",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Contrast",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Vignette",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.20000000298023224
+      },
+      {
+        "name": "Aberration",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.15000000596046448
+      },
+      {
+        "name": "Show Focus",
+        "type": "bool",
+        "default": false
+      },
+      {
+        "name": "Mix",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "Preset",
+        "type": "choice",
+        "options": [
+          "Custom",
+          "Model Village",
+          "Toy Traffic",
+          "Street Level",
+          "Architect's Model",
+          "Portrait Iris",
+          "Anamorphic Dream",
+          "Cheap Lens",
+          "Landscape Haze"
+        ],
+        "default": "Custom",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0
+        ],
+        "default_value": 0.0
+      }
+    ]
+  }
+}

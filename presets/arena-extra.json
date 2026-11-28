@@ -1,0 +1,68 @@
+{
+  "both": [
+    {
+      "name": "Soft Centre",
+      "params": {
+        "Focus Shape": "Radial",
+        "Focus Width": 0.22,
+        "Feather": 0.4,
+        "Invert Focus": true,
+        "Blur": "Gaussian",
+        "Blur Amount": 0.55,
+        "Highlights": 0.2,
+        "Saturation": 0.5,
+        "Contrast": 0.5,
+        "Vignette": 0.0,
+        "Aberration": 0.0
+      }
+    },
+    {
+      "name": "Bokeh Night",
+      "params": {
+        "Focus Shape": "Radial",
+        "Focus Width": 0.18,
+        "Feather": 0.3,
+        "Blur": "Bokeh Disc",
+        "Blur Amount": 0.8,
+        "Aperture": "6 Blades",
+        "Aperture Angle": 0.1,
+        "Highlights": 0.9,
+        "Saturation": 0.55,
+        "Contrast": 0.55,
+        "Vignette": 0.35,
+        "Aberration": 0.1
+      }
+    },
+    {
+      "name": "Diorama Overhead",
+      "params": {
+        "Focus Shape": "Linear Band",
+        "Focus Width": 0.14,
+        "Feather": 0.28,
+        "Blur": "Bokeh Disc",
+        "Blur Amount": 0.6,
+        "Aperture": "5 Blades",
+        "Highlights": 0.5,
+        "Saturation": 0.75,
+        "Contrast": 0.65,
+        "Vignette": 0.3,
+        "Aberration": 0.12
+      }
+    },
+    {
+      "name": "Subtle Falloff",
+      "params": {
+        "Focus Shape": "Linear Band",
+        "Focus Width": 0.32,
+        "Feather": 0.55,
+        "Blur": "Gaussian",
+        "Blur Amount": 0.25,
+        "Highlights": 0.1,
+        "Saturation": 0.5,
+        "Contrast": 0.5,
+        "Vignette": 0.05,
+        "Aberration": 0.0
+      }
+    }
+  ]
+}

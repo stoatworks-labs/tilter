@@ -1,0 +1,281 @@
+{
+  "SW Tilter": {
+    "kind": "effect",
+    "uid": "TL01",
+    "keep": [
+      "Focus X",
+      "Focus Y",
+      "Angle",
+      "Quality",
+      "Show Focus",
+      "Mix",
+      "Opacity"
+    ],
+    "presets": [
+      {
+        "name": "Model Village",
+        "params": {
+          "Focus Shape": "Linear Band",
+          "Focus Width": 0.18,
+          "Feather": 0.35,
+          "Iris Aspect": 0.5,
+          "Horizon": 0.35,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.5,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.55,
+          "Aperture": "6 Blades",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.4,
+          "Saturation": 0.66,
+          "Contrast": 0.6,
+          "Vignette": 0.3,
+          "Aberration": 0.15,
+          "Preset": "Model Village"
+        }
+      },
+      {
+        "name": "Toy Traffic",
+        "params": {
+          "Focus Shape": "Linear Band",
+          "Focus Width": 0.1,
+          "Feather": 0.22,
+          "Iris Aspect": 0.5,
+          "Horizon": 0.35,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.5,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.75,
+          "Aperture": "5 Blades",
+          "Aperture Angle": 0.2,
+          "Highlights": 0.6,
+          "Saturation": 0.72,
+          "Contrast": 0.62,
+          "Vignette": 0.35,
+          "Aberration": 0.2,
+          "Preset": "Toy Traffic"
+        }
+      },
+      {
+        "name": "Street Level",
+        "params": {
+          "Focus Shape": "Tilted Plane",
+          "Focus Width": 0.12,
+          "Feather": 0.3,
+          "Iris Aspect": 0.5,
+          "Horizon": 0.3,
+          "Tilt": 0.68,
+          "Falloff Rate": 0.55,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.5,
+          "Aperture": "6 Blades",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.35,
+          "Saturation": 0.6,
+          "Contrast": 0.56,
+          "Vignette": 0.25,
+          "Aberration": 0.12,
+          "Preset": "Street Level"
+        }
+      },
+      {
+        "name": "Architect's Model",
+        "params": {
+          "Focus Shape": "Tilted Plane",
+          "Focus Width": 0.22,
+          "Feather": 0.4,
+          "Iris Aspect": 0.5,
+          "Horizon": 0.28,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.42,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.35,
+          "Aperture": "8 Blades",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.2,
+          "Saturation": 0.5,
+          "Contrast": 0.5,
+          "Vignette": 0.1,
+          "Aberration": 0.05,
+          "Preset": "Architect's Model"
+        }
+      },
+      {
+        "name": "Portrait Iris",
+        "params": {
+          "Focus Shape": "Radial",
+          "Focus Width": 0.2,
+          "Feather": 0.32,
+          "Iris Aspect": 0.55,
+          "Horizon": 0.35,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.5,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.6,
+          "Aperture": "Circular",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.7,
+          "Saturation": 0.54,
+          "Contrast": 0.52,
+          "Vignette": 0.3,
+          "Aberration": 0.1,
+          "Preset": "Portrait Iris"
+        }
+      },
+      {
+        "name": "Anamorphic Dream",
+        "params": {
+          "Focus Shape": "Radial",
+          "Focus Width": 0.16,
+          "Feather": 0.34,
+          "Iris Aspect": 0.78,
+          "Horizon": 0.35,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.5,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.62,
+          "Aperture": "Circular",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.8,
+          "Saturation": 0.58,
+          "Contrast": 0.5,
+          "Vignette": 0.45,
+          "Aberration": 0.5,
+          "Preset": "Anamorphic Dream"
+        }
+      },
+      {
+        "name": "Cheap Lens",
+        "params": {
+          "Focus Shape": "Radial",
+          "Focus Width": 0.14,
+          "Feather": 0.55,
+          "Iris Aspect": 0.5,
+          "Horizon": 0.35,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.5,
+          "Depth Focus": 0.7,
+          "Depth Contrast": 0.45,
+          "Invert Focus": false,
+          "Blur": "Gaussian",
+          "Blur Amount": 0.45,
+          "Aperture": "Circular",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.1,
+          "Saturation": 0.42,
+          "Contrast": 0.44,
+          "Vignette": 0.6,
+          "Aberration": 0.7,
+          "Preset": "Cheap Lens"
+        }
+      },
+      {
+        "name": "Landscape Haze",
+        "params": {
+          "Focus Shape": "Image Depth (guess)",
+          "Focus Width": 0.12,
+          "Feather": 0.45,
+          "Iris Aspect": 0.5,
+          "Horizon": 0.35,
+          "Tilt": 0.5,
+          "Falloff Rate": 0.5,
+          "Depth Focus": 0.3,
+          "Depth Contrast": 0.6,
+          "Invert Focus": false,
+          "Blur": "Gaussian",
+          "Blur Amount": 0.4,
+          "Aperture": "Circular",
+          "Aperture Angle": 0.0,
+          "Highlights": 0.25,
+          "Saturation": 0.56,
+          "Contrast": 0.54,
+          "Vignette": 0.2,
+          "Aberration": 0.08,
+          "Preset": "Landscape Haze"
+        }
+      },
+      {
+        "name": "Soft Centre",
+        "params": {
+          "Focus Shape": "Radial",
+          "Focus Width": 0.22,
+          "Feather": 0.4,
+          "Invert Focus": true,
+          "Blur": "Gaussian",
+          "Blur Amount": 0.55,
+          "Highlights": 0.2,
+          "Saturation": 0.5,
+          "Contrast": 0.5,
+          "Vignette": 0.0,
+          "Aberration": 0.0
+        }
+      },
+      {
+        "name": "Bokeh Night",
+        "params": {
+          "Focus Shape": "Radial",
+          "Focus Width": 0.18,
+          "Feather": 0.3,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.8,
+          "Aperture": "6 Blades",
+          "Aperture Angle": 0.1,
+          "Highlights": 0.9,
+          "Saturation": 0.55,
+          "Contrast": 0.55,
+          "Vignette": 0.35,
+          "Aberration": 0.1
+        }
+      },
+      {
+        "name": "Diorama Overhead",
+        "params": {
+          "Focus Shape": "Linear Band",
+          "Focus Width": 0.14,
+          "Feather": 0.28,
+          "Blur": "Bokeh Disc",
+          "Blur Amount": 0.6,
+          "Aperture": "5 Blades",
+          "Highlights": 0.5,
+          "Saturation": 0.75,
+          "Contrast": 0.65,
+          "Vignette": 0.3,
+          "Aberration": 0.12
+        }
+      },
+      {
+        "name": "Subtle Falloff",
+        "params": {
+          "Focus Shape": "Linear Band",
+          "Focus Width": 0.32,
+          "Feather": 0.55,
+          "Blur": "Gaussian",
+          "Blur Amount": 0.25,
+          "Highlights": 0.1,
+          "Saturation": 0.5,
+          "Contrast": 0.5,
+          "Vignette": 0.05,
+          "Aberration": 0.0
+        }
+      }
+    ]
+  }
+}
