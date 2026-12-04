@@ -148,6 +148,28 @@ real glass does.
 `Show Focus` paints the field over the picture so you can place a focal plane by
 looking at it rather than by squinting at softness.
 
+`Preset` picks one of eight lenses: **Model Village**, **Toy Traffic**, **Street
+Level**, **Architect's Model**, **Portrait Iris**, **Anamorphic Dream**, **Cheap
+Lens** and **Landscape Haze**. A preset never moves `Focus X`, `Focus Y` or
+`Angle` (that's where your subject is) and never touches `Quality`, `Show Focus`
+or `Mix`. Move any control a preset covers and Preset goes back to Custom.
+
+**Resolume's own preset menu** (the dropdown at the top of the effect's panel)
+has twelve from v0.1.7: the eight above, which also set the Preset control so
+the two agree, plus four the control doesn't have. **Soft Centre** turns on
+Invert Focus over a radial focus, so the middle goes soft and the edges stay
+sharp; **Bokeh Night** is a small radial focus and heavy six-blade bokeh with
+the highlights pushed, for lights at night; **Diorama Overhead** is a thin band
+with five-blade bokeh and the colour pushed hard, the model-village look from
+above; **Subtle Falloff** is a wide, soft band with light Gaussian blur and no
+colour push or fringing. There's nothing to install: the first time Arena or
+Avenue loads Tilter, it writes them into `Documents/Resolume Arena/Presets/Video
+Effects/SW Tilter/` before Resolume reads that folder. They leave Focus X, Focus
+Y, Angle, Quality, Show Focus, Mix and Arena's Opacity alone. Tilter only
+replaces a preset it wrote and you haven't changed: edit one and yours stays,
+delete one and it stays gone. Delete the folder to get them all back, or set
+`STOATWORKS_ARENA_PRESETS=off` to stop it writing anything.
+
 ## Status
 
 Verified on macOS 26.4 by `tools/verify.sh`:
@@ -163,6 +185,9 @@ Verified on macOS 26.4 by `tools/verify.sh`:
   the disc its radius predicts, six blades cover 0.87 of that area (geometry
   says 0.83), and halving the radius quarters the area.
 - **Every factory preset is distinct and none is degenerate.**
+- **Resolume's preset menu matches the Preset control**:
+  `tools/arena_presets_table.py --check`, and the preset kit's `build . --check`
+  on the compiled-in XML.
 - macOS build is universal (arm64 + x86_64) and exports `plugMain`.
 
 **Loaded into Resolume Arena on macOS and confirmed working**, so the plugin

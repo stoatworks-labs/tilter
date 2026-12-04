@@ -118,6 +118,38 @@ sharp zone is.
 
 ---
 
+## Presets
+
+**Preset** picks one of eight lenses: **Model Village**, **Toy Traffic**, **Street Level**,
+**Architect's Model**, **Portrait Iris**, **Anamorphic Dream**, **Cheap Lens** and **Landscape
+Haze**. A preset never moves **Focus X**, **Focus Y** or **Angle**, because that's where your
+subject is in your own footage, and never touches **Quality**, **Show Focus** or **Mix**. Move any
+control a preset covers and Preset goes back to **Custom**.
+
+### Presets in Resolume's own menu
+
+From v0.1.7 Resolume's own preset menu, the dropdown at the top of the effect's panel, has twelve:
+the eight above, which also set the Preset control so the two agree, plus four the control
+doesn't have.
+
+- **Soft Centre**: **Invert Focus** on a radial focus, so the middle goes soft and the edges stay
+  sharp.
+- **Bokeh Night**: a small radial focus and heavy six-blade bokeh with the highlights pushed, for
+  lights at night.
+- **Diorama Overhead**: a thin band with five-blade bokeh and the colour pushed hard, the
+  model-village look from above.
+- **Subtle Falloff**: a wide, soft band with light Gaussian blur and no colour push or fringing.
+
+There's nothing to install. The first time Arena or Avenue loads Tilter, it writes them into
+`Documents/Resolume Arena/Presets/Video Effects/SW Tilter/` before Resolume reads that folder, so
+they're there on the first launch. They leave Focus X, Focus Y, Angle, Quality, Show Focus, Mix
+and Arena's own Opacity alone, because the framing belongs to your footage and the rest to your
+machine and your composition. Tilter only replaces a preset it wrote and you haven't changed:
+edit one and yours stays, delete one and it stays gone. Delete the whole folder to get them all
+back. Set `STOATWORKS_ARENA_PRESETS=off` to stop it writing anything.
+
+---
+
 ## If it looks wrong
 
 **It reads as a blurred photograph, not a miniature.** Almost always the falloff. Switch to
