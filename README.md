@@ -43,16 +43,16 @@ plugin's own shaders in WebGL2. Nothing gets uploaded.
 
 ## Download
 
-**[v0.1.6](https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.6)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.1.7](https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.7)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`tilter-0.1.6-macos-universal.dmg`](https://github.com/stoatworks-labs/tilter/releases/download/v0.1.6/tilter-0.1.6-macos-universal.dmg) | 216 KB |
-| Universal (Apple Silicon + Intel) · .zip archive | [`tilter-macos-universal.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-macos-universal.zip) | 179 KB |
-| Universal (Apple Silicon + Intel) · .zip archive (OpenFX — Resolve, Vegas, Nuke) | [`tilter-ofx-macos-universal.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-ofx-macos-universal.zip) | 275 KB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`tilter-0.1.7-macos-universal.dmg`](https://github.com/stoatworks-labs/tilter/releases/download/v0.1.7/tilter-0.1.7-macos-universal.dmg) | 259 KB |
+| Universal (Apple Silicon + Intel) · .zip archive | [`tilter-macos-universal.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-macos-universal.zip) | 217 KB |
+| Universal (Apple Silicon + Intel) · .zip archive (OpenFX — Resolve, Vegas, Nuke) | [`tilter-ofx-macos-universal.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-ofx-macos-universal.zip) | 270 KB |
 
 </details>
 
@@ -61,8 +61,8 @@ plugin's own shaders in WebGL2. Nothing gets uploaded.
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`tilter-0.1.6-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/tilter/releases/download/v0.1.6/tilter-0.1.6-windows-x86_64-setup.exe) | 220 KB |
-| x64 · .zip archive | [`tilter-windows-x86_64.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-windows-x86_64.zip) | 113 KB |
+| x64 · .exe installer | [`tilter-0.1.7-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/tilter/releases/download/v0.1.7/tilter-0.1.7-windows-x86_64-setup.exe) | 263 KB |
+| x64 · .zip archive | [`tilter-windows-x86_64.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-windows-x86_64.zip) | 140 KB |
 | x64 · .zip archive (OpenFX — Resolve, Vegas, Nuke) | [`tilter-ofx-windows-x86_64.zip`](https://github.com/stoatworks-labs/tilter/releases/latest/download/tilter-ofx-windows-x86_64.zip) | 81 KB |
 
 </details>
